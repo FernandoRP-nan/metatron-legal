@@ -8,6 +8,10 @@ Documentos legales públicos de Metatrón para Android.
 
 **Contacto:** fernando.rdz.prianti@gmail.com
 
+## Condiciones del Servicio
+
+https://fernandorp-nan.github.io/metatron-legal/terms/
+
 ## Política de Privacidad
 
 URL pública (GitHub Pages):
